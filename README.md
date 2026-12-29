@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Dion Shabani
 
-<!--
-**dionshabani/dionshabani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web and C++ projects, from credential verification demos to terminal applications.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[VeriDegree](https://github.com/dionshabani/VeriDegree)** — Academic credential issuance and verification demo for BlockJump Challenge 1, built with Vue 3, TypeScript, Express and the Compellio Registry.
+
+**[Kino4](https://github.com/dionshabani/Kino4)** — A team-built C++17 cinema booking terminal application with an updating seat map and group seating.
+
+## Technologies
+
+C++17 · JavaScript · TypeScript · Vue 3 · HTML · CSS
